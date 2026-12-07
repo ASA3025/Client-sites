@@ -10,7 +10,7 @@ Each business gets its own folder:
   brief.md     the business description, status and notes
 ```
 
-Preview URL: `https://asa3025.github.io/client-sites/<business-slug>/`
+Preview URL: `https://asa3025.github.io/Client-sites/<business-slug>/`
 
 ## Workflow
 
