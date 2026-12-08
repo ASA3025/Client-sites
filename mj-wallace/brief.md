@@ -2,7 +2,7 @@
 Status: preview
 Created: 2026-12-07
 Contact: 07595 302917 / info@mjwallace.co.uk
-Preview: https://asa3025.github.io/Client-sites/mj-wallace/
+Preview: https://forgewell.uk/mj-wallace/
 
 ## Description (as given)
 Lead from Which? Trusted Traders / own website audit. Current site issues: On your current site, a solar photo is labelled as LED lighting, links carry debug code ("PageSpeed=off"), and the Privacy Policy isn't linked

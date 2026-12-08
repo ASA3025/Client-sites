@@ -109,6 +109,40 @@ OVR = {
  "charles-grosvenor": ("Loft conversions and building work in Redditch.", "Lofts, extensions and renovations, planned and finished properly."),
 }
 
+# Per-lead variation so previews in the same trade don't look identical.
+# Each lead's position within its theme picks a unique mix of these.
+ALT = {  # theme: (accents [(accent, ink)], alt font (google spec, body family, heading family or None))
+ "heat": ([("#E8A33D","#0B1A2E"),("#C9472A","#FFFFFF"),("#1F7F78","#FFFFFF")], ("Plus+Jakarta+Sans:wght@400;600;800","Plus Jakarta Sans",None)),
+ "electric": ([("#FFC300","#14213D"),("#4CC9F0","#14213D"),("#FF7A45","#14213D")], ("Archivo:wght@400;600;800","Archivo",None)),
+ "roof": ([("#2F3A44","#FFFFFF"),("#B3412E","#FFFFFF"),("#1F5C7A","#FFFFFF")], ("Rubik:wght@400;600;800","Rubik",None)),
+ "build": ([("#E8590C","#FFFFFF"),("#B03A2E","#FFFFFF"),("#D4A017","#22282A")], ("Oswald:wght@500;700&family=Inter:wght@400;600","Inter","Oswald")),
+ "interiors": ([("#3B2F4A","#FFFFFF"),("#7A4E2D","#FFFFFF"),("#2E5E4E","#FFFFFF")], ("Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;600;700","DM Sans","Fraunces")),
+ "outdoor": ([("#3F6B2A","#FFFFFF"),("#8A5A2B","#FFFFFF"),("#2F5D62","#FFFFFF")], ("Figtree:wght@400;600;800","Figtree",None)),
+ "lock": ([("#0FA3A3","#FFFFFF"),("#E0B83E","#1E2328"),("#E5484D","#FFFFFF")], ("Chivo:wght@400;600;800","Chivo",None)),
+}
+H1ALT = {
+ "heat": ["Heating and plumbing you can rely on in {town}.", "Warm homes and working boilers across {town}.", "Boilers, heating and plumbing in {town}, sorted."],
+ "electric": ["Electrical work in {town}, done properly.", "Safe, tidy electrical work across {town}.", "Electricians for homes and businesses in {town}."],
+ "roof": ["Roofing in {town} you can stop worrying about.", "A sound roof over your head in {town}.", "Roof repairs and replacements across {town}."],
+ "build": ["Building work in {town}, planned and finished properly.", "Extensions and renovations across {town}.", "Building projects in {town}, from plans to finish."],
+ "interiors": ["Better rooms, made to fit your home.", "Rooms you'll love using, fitted properly.", "Designed around your home, fitted with care."],
+ "outdoor": ["Outside spaces in {town}, looking their best.", "Driveways and patios across {town}, done right.", "Make the outside of your home in {town} look new."],
+ "lock": ["Locked out in {town}? Call us."],
+}
+COPY = {
+ "svc_h": ["What we do", "Our services", "How we can help", "Services"],
+ "svc_p": ["Get in touch with what you need and we'll talk you through the options.",
+           "Here's the work we take on. Not sure if your job fits? Just ask.",
+           "Tell us about the job and we'll let you know how we can help.",
+           "A quick look at the work we do. Ask if you don't see your job listed."],
+ "con_h": ["Get in touch", "Talk to us", "Ask us about your job", "Contact us"],
+}
+
+def variant(b):
+    same = [x["slug"] for x in L if x["t"] == b["t"]]
+    i = same.index(b["slug"])
+    return dict(h1=(i // 3) % 3, layout=i % 3, accent=(i % 9) // 3, font=(i // 9) % 2, svc=(i + 1) % 3, copy=i % 4, pill=(i // 2) % 2)
+
 def tel(p):
     d = re.sub(r"\D", "", p)
     return "+44" + d[1:] if d.startswith("0") else "+" + d
@@ -120,10 +154,18 @@ def services_html(keys, theme):
     return "".join(f'<div class="svc"><h3>{E(t)}</h3><p>{E(d)}</p></div>' for t, d in items)
 
 def page(b):
-    th = THEMES[b["t"]]
+    th = dict(THEMES[b["t"]])
+    v = variant(b)
+    acc, alt = ALT[b["t"]]
+    th["accent"], th["accent_ink"] = acc[v["accent"]]
+    if v["font"]:
+        th["font"], th["fam"] = alt[0], alt[1]
+        if alt[2]: th["hfam"] = alt[2]
+        else: th.pop("hfam", None)
     town = b["town"]
     t0 = town.split(",")[0]
-    h1 = th["h1"].format(town=t0)
+    opts = H1ALT[b["t"]]
+    h1 = opts[v["h1"] % len(opts)].format(town=t0)
     sub = th["sub"].format(town=t0)
     if "windows" in b["s"] and b["t"] == "interiors":
         h1 = f"Windows and doors in {t0}, made to measure."
@@ -144,6 +186,19 @@ def page(b):
     jsonld = json.dumps({"@context": "https://schema.org", "@type": "LocalBusiness", "name": b["legal"], "telephone": tel(phone), "email": email,
                          "areaServed": town, "address": {"@type": "PostalAddress", "addressLocality": town, "addressCountry": "GB"}})
     mail = f"mailto:{email}?subject=Enquiry"
+    css = []
+    if v["layout"] == 1 and not wide:
+        css.append(".hero .wrap{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}.hero .wrap>.art,.hero .wrap>.cu{order:-1}")
+    elif v["layout"] in (1, 2):
+        css.append(".hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center;justify-items:center}.hero p{margin-left:auto;margin-right:auto}.hero h1{max-width:20ch;margin-left:auto;margin-right:auto}.hero .wrap>.art{max-width:150px;order:-1}.hero .wrap>.cu{order:-1;width:100%;max-width:520px}.btn{margin:0 .3rem .6rem}")
+    if v["svc"] == 1:
+        css.append(".svc{background:#F7F8FA;border-radius:var(--r);padding:1.2rem 1.3rem;border-left:4px solid var(--accent)}.svc h3{border-top:0;padding-top:0}")
+    elif v["svc"] == 2:
+        css.append(".grid{gap:0 2.5rem}.svc{border-bottom:1px solid #E3E6EA;padding:1.1rem 0}.svc h3{border-top:0;padding-top:0;display:flex;gap:.6rem;align-items:baseline}.svc h3::before{content:'';flex:none;width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);transform:translateY(-.1rem)}")
+    if v["pill"]:
+        css.append(".btn,.top-call,.callbar a{border-radius:999px}.callbar a{border-radius:0}")
+    extra_css = "".join(css)
+    svc_h, svc_p, con_h = COPY["svc_h"][v["copy"]], COPY["svc_p"][v["copy"]], COPY["con_h"][v["copy"]]
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -201,6 +256,7 @@ h2{{font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1;margin:0 0 1rem;color:v
 footer{{background:#0E1218;color:#99A3AF;font-size:.88rem;padding:1.5rem 0 5rem}}
 .pv{{background:#FFF3CD;color:#5C4500;font-size:.85rem;text-align:center;padding:.45rem 1rem}}
 .callbar{{display:none}}
+{extra_css}
 @media (max-width:820px){{
  .hero .wrap,.two{{grid-template-columns:1fr}}
  .art{{max-width:150px;justify-self:start}}
@@ -213,7 +269,7 @@ footer{{background:#0E1218;color:#99A3AF;font-size:.88rem;padding:1.5rem 0 5rem}
 </style>
 </head>
 <body>
-<div class="pv">Preview design made for {E(b['name'])} by Arun. This is not {E(b['name'])}'s official website.</div>
+<div class="pv">Preview design made for {E(b['name'])} by Forgewell Digital. This is not {E(b['name'])}'s official website.</div>
 <header class="top"><div class="wrap">
  <a class="brand" href="#">{E(b['name'])}</a>
  <a class="top-call" href="tel:{tel(phone)}">{E(phone)}</a>
@@ -228,8 +284,8 @@ footer{{background:#0E1218;color:#99A3AF;font-size:.88rem;padding:1.5rem 0 5rem}
  {hero_art}
 </div>{hero_bottom}</section>
 <section id="services"><div class="wrap">
- <h2>What we do</h2>
- <p class="lead">Get in touch with what you need and we'll talk you through the options.</p>
+ <h2>{E(svc_h)}</h2>
+ <p class="lead">{E(svc_p)}</p>
  <div class="grid">{services_html(b['s'], b['t'])}</div>
 </div></section>
 <section class="band"><div class="wrap two">
@@ -242,7 +298,7 @@ footer{{background:#0E1218;color:#99A3AF;font-size:.88rem;padding:1.5rem 0 5rem}
  <div class="ph"><b>PLACEHOLDER: photos of your work</b>A few photos of recent jobs go here.</div>
 </div></section>
 <section class="contact" id="contact"><div class="wrap two">
- <div><h2>Get in touch</h2><p class="lead">Tell us what you need and where you are, and we'll get back to you.</p></div>
+ <div><h2>{E(con_h)}</h2><p class="lead">Tell us what you need and where you are, and we'll get back to you.</p></div>
  <dl>
   <dt>Phone</dt><dd><a href="tel:{tel(phone)}">{E(phone)}</a></dd>
   <dt>Email</dt><dd><a href="mailto:{email}">{E(email)}</a></dd>
@@ -260,7 +316,7 @@ def brief(b):
 Status: preview
 Created: 2026-12-07
 Contact: {b['phone']} / {b['email']}
-Preview: https://asa3025.github.io/Client-sites/{b['slug']}/
+Preview: https://forgewell.uk/{b['slug']}/
 
 ## Description (as given)
 Lead from Which? Trusted Traders / own website audit. {'No website found; Which? listing shows a free email address.' if b.get('nosite') else 'Current site issues: ' + b.get('flaw','')}
