@@ -108,6 +108,20 @@ h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
 .cbox dt{color:#A9ADB6;font-size:.9rem;margin-top:.8rem}.cbox dt:first-child{margin-top:0}.cbox dd{margin:0;font-weight:600;font-size:1.15rem;overflow-wrap:anywhere}
 footer{background:#08090B;color:#8B9099;font-size:.88rem;padding:1.4rem 0}
 @media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* doors: pick your path */
+.doors{background:var(--deep);border-bottom:1px solid var(--line)}
+.doors .wrap{padding-top:2.2rem;padding-bottom:2.6rem}
+.doors h2{font-size:1.35rem;margin-bottom:1rem}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem}
+.door{display:flex;align-items:center;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.4rem;text-decoration:none;transition:border-color .2s,transform .2s}
+.door:hover{border-color:var(--spark);transform:translateY(-2px)}
+.door .ic{flex:none;width:48px;height:48px;border-radius:12px;background:#1E2026;display:grid;place-items:center}
+.door b{display:block;color:#fff;font:700 1.15rem "Schibsted Grotesk",sans-serif}
+.door span{color:var(--muted);font-size:.95rem}
+.door .go{margin-left:auto;color:var(--spark);font-weight:600;white-space:nowrap}
+.door.here{border-color:#3A3D44}
+@media(max-width:700px){.dgrid{grid-template-columns:minmax(0,1fr)}.door .go{display:none}}
 </style>
 </head>
 <body>
@@ -128,6 +142,14 @@ footer{background:#08090B;color:#8B9099;font-size:.88rem;padding:1.4rem 0}
  </div>
  <div class="phone">
   <video src="assets/ad-styles.mp4" poster="assets/ad-styles-poster.jpg" autoplay muted loop playsinline aria-label="Six example ad styles made by Forgewell for fictional brands"></video>
+ </div>
+</div></section>
+
+<section class="doors" aria-label="What we do"><div class="wrap">
+ <h2>What are you looking for?</h2>
+ <div class="dgrid">
+  <a class="door here" href="#work"><span class="ic"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="3" width="20" height="20" rx="4" fill="none" stroke="#FFC93C" stroke-width="2"/><path d="M8 17l4-5 3 3 3-4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Ads for skincare and wellness brands</b><span>Facebook and Instagram ad creative</span></span><span class="go">See our work</span></a>
+  <a class="door" href="/websites/"><span class="ic"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="5" width="20" height="16" rx="3" fill="none" stroke="#FFC93C" stroke-width="2"/><path d="M3 10h20" stroke="#FFC93C" stroke-width="2"/><path d="M8 15h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><span><b>Websites for trades and local businesses</b><span>West Midlands, free preview first</span></span><span class="go">Go to websites</span></a>
  </div>
 </div></section>
 
