@@ -839,5 +839,182 @@
    "cladding"
   ],
   "nosite": true
+ },
+ {
+  "slug": "badger-windows",
+  "name": "Badger Windows",
+  "legal": "Badger Windows Ltd",
+  "co": "",
+  "phone": "0121 471 2799",
+  "email": "badger@badgerwindows.co.uk",
+  "town": "Stirchley, Birmingham",
+  "t": "interiors",
+  "s": [
+   "windows",
+   "doors",
+   "aluminium",
+   "conservatories",
+   "glassroofs"
+  ],
+  "flaw": "Your current site stops people zooming in on their phones, and the title of your windows and doors page reads \"Badger Wiindows\" in Google and browser tabs"
+ },
+ {
+  "slug": "solihull-wdc",
+  "name": "Solihull WDC",
+  "legal": "Solihull WDC Ltd",
+  "co": "12722817",
+  "phone": "0121 468 1004",
+  "email": "office@solihullwindows.co.uk",
+  "town": "Yardley, Birmingham",
+  "t": "interiors",
+  "s": [
+   "windows",
+   "doors",
+   "aluminium",
+   "conservatories",
+   "roofline"
+  ],
+  "flaw": "On your current site, the links under your services still read \"Service 1 link\" to \"Service 5 link\" from the template, and it says the company was founded in 2020 but also has over 40 years of installation expertise"
+ },
+ {
+  "slug": "northfield-glass-centre",
+  "name": "Northfield Glass Centre",
+  "legal": "Northfield Glass Centre Limited",
+  "co": "03239697",
+  "phone": "0121 475 4544",
+  "email": "ngcltd@btinternet.com",
+  "town": "Northfield, Birmingham",
+  "t": "interiors",
+  "s": [
+   "windows",
+   "doors",
+   "conservatories",
+   "glassroofs"
+  ],
+  "flaw": "On your current site, the \"Call Me Back\" box shows \"Ouch! There was a server error.\", so call-back requests may not be reaching you, and the Stourbridge and Dudley phone links have a doubled \"++\" in them"
+ },
+ {
+  "slug": "bradley-scott-windows",
+  "name": "Bradley Scott Windows",
+  "legal": "Bradley Scott Windows Limited",
+  "co": "03862344",
+  "phone": "01827 288688",
+  "email": "andy@bradleyscottwindows.co.uk",
+  "town": "Tamworth",
+  "t": "interiors",
+  "s": [
+   "windows",
+   "doors",
+   "conservatories",
+   "aluminium",
+   "glassroofs"
+  ],
+  "flaw": "Your current site still shows a ©2024 footer, your services page has an \"Auto Maintenance FAQs\" heading left over from a template, and the email address in your contact details doesn't open an email when clicked"
+ },
+ {
+  "slug": "rooftop-systems",
+  "name": "Rooftop Systems",
+  "legal": "Rooftop Systems Ltd",
+  "co": "",
+  "phone": "0800 112 3447",
+  "email": "rooftopsystems2015@gmail.com",
+  "town": "Stoke-on-Trent",
+  "t": "roof",
+  "s": [
+   "flatroofs",
+   "roofrepairs",
+   "roofline",
+   "cladding"
+  ],
+  "flaw": "Your current site still shows a ©2015 footer, which can make people wonder whether the business is still trading"
+ },
+ {
+  "slug": "a1-hartshill-pvcu",
+  "name": "A1 Hartshill PVCU",
+  "legal": "A1 Hartshill PVCU Ltd",
+  "co": "06395001",
+  "phone": "07939 032845",
+  "email": "a1hartshillpvcultd@gmail.com",
+  "town": "Newcastle-under-Lyme",
+  "t": "roof",
+  "s": [
+   "flatroofs",
+   "roofline",
+   "roofrepairs",
+   "windows",
+   "doors"
+  ],
+  "nosite": true
+ },
+ {
+  "slug": "simax-electrical",
+  "name": "Simax Electrical",
+  "legal": "Simax Electrical Ltd",
+  "co": "11959353",
+  "phone": "0121 269 1686",
+  "email": "info@simaxelectrical.co.uk",
+  "town": "Oldbury",
+  "t": "electric",
+  "s": [
+   "eicr",
+   "rewires",
+   "fuseboards",
+   "ev",
+   "lighting",
+   "faults"
+  ],
+  "flaw": "On your current site, the \"Call us\" button dials a +1 number in US format instead of your UK number, and two headings on the What We Offer page have no text under them"
+ },
+ {
+  "slug": "ace-solar-energy",
+  "name": "Ace Solar Energy",
+  "legal": "Ace Electrical (Wolverhampton) Ltd",
+  "co": "",
+  "phone": "01902 425120",
+  "email": "martin@aceelec.co.uk",
+  "town": "Wolverhampton",
+  "t": "electric",
+  "s": [
+   "solar",
+   "commercial",
+   "faults"
+  ],
+  "flaw": "Your current site still talks about a VAT change that \"may happen in the middle of this year 2016\" and quotes a 4.39p feed-in tariff, so it looks like it hasn't been updated in years"
+ },
+ {
+  "slug": "belka",
+  "name": "Belka",
+  "legal": "Belka Ltd",
+  "co": "11629418",
+  "phone": "07756 332488",
+  "email": "arielbelka@gmail.com",
+  "town": "Evesham",
+  "t": "interiors",
+  "s": [
+   "bathrooms",
+   "kitchens",
+   "renovations",
+   "fitting"
+  ],
+  "flaw": "Your current site still shows a 2024 footer, and behind the scenes it's named \"Stafford Building Services Ltd\", which can show up when your link is shared"
+ },
+ {
+  "slug": "allsafe-electrical",
+  "name": "Allsafe Electrical",
+  "legal": "Allsafe Electrical Services Ltd",
+  "co": "06468671",
+  "phone": "07545 435003",
+  "email": "edward@allsafe-electrical-services.co.uk",
+  "town": "Sheldon, Birmingham",
+  "t": "electric",
+  "s": [
+   "fuseboards",
+   "eicr",
+   "lighting",
+   "ev",
+   "faults",
+   "commercial"
+  ],
+  "flaw": "Your current site still shows a ©2025 footer, its name behind the scenes is \"Form Fills 3 - New\" (which can show up when your link is shared), and there are typos like \"your piece of mind\""
  }
 ]

@@ -106,6 +106,7 @@ OVR = {
  "cord-ev": ("EV charging, installed properly.", "Home and workplace charge points fitted across Birmingham and beyond."),
  "ensign-conservatory-roofs": ("A conservatory you can use all year.", "Solid, insulated conservatory roof replacements across Redditch and the West Midlands."),
  "alvaston-loft-conversions": ("Loft conversions in Walsall, start to finish.", "Turn unused loft space into a bedroom, office or bathroom."),
+ "ace-solar-energy": ("Solar panels in Wolverhampton, designed and fitted properly.", "Solar PV for homes and businesses across Wolverhampton and the West Midlands."),
  "charles-grosvenor": ("Loft conversions and building work in Redditch.", "Lofts, extensions and renovations, planned and finished properly."),
 }
 
