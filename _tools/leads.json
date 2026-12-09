@@ -1016,5 +1016,184 @@
    "commercial"
   ],
   "flaw": "Your current site still shows a ©2025 footer, its name behind the scenes is \"Form Fills 3 - New\" (which can show up when your link is shared), and there are typos like \"your piece of mind\""
+ },
+ {
+  "slug": "bridgnorth-windows",
+  "name": "Bridgnorth Windows",
+  "legal": "The Real Bridgnorth Windows UK Ltd",
+  "co": "06923320",
+  "phone": "01746 762855",
+  "email": "martyn@bridgnorthwindows.co.uk",
+  "town": "Bridgnorth",
+  "t": "interiors",
+  "s": [
+   "windows",
+   "doors",
+   "conservatories",
+   "aluminium",
+   "roofline"
+  ],
+  "flaw": "Your current site still shows a ©2018 footer, it stops people zooming in on their phones, and the \"Other Products\" menu link goes nowhere"
+ },
+ {
+  "slug": "pipeworks-heating",
+  "name": "Pipeworks Heating",
+  "legal": "Pipeworks Heating Limited",
+  "co": "06529601",
+  "phone": "01782 205482",
+  "email": "info@pipeworksheating.co.uk",
+  "town": "Stoke-on-Trent",
+  "t": "heat",
+  "s": [
+   "boilers",
+   "servicing",
+   "repairs",
+   "central",
+   "plumbing",
+   "bathroomsheat"
+  ],
+  "flaw": "Your current site has links selling cheap football shirts in its footer, which look like spam, and it stops people zooming in on their phones"
+ },
+ {
+  "slug": "aspire-drives",
+  "name": "Aspire Drives",
+  "legal": "Aspire Drives Ltd",
+  "co": "14771902",
+  "phone": "07809 141566",
+  "email": "contact@aspiredrives.co.uk",
+  "town": "Kings Norton, Birmingham",
+  "t": "outdoor",
+  "s": [
+   "driveways",
+   "patios",
+   "landscaping",
+   "drivewayclean",
+   "walls"
+  ],
+  "flaw": "On your current site, the \"Services\" and \"Locations\" menu links go nowhere, and there are typos like \"vigrously\" and \"independant\" on the homepage"
+ },
+ {
+  "slug": "mullins-heating",
+  "name": "Mullins Heating",
+  "legal": "Mullins Heating Limited",
+  "co": "06859074",
+  "phone": "01743 240222",
+  "email": "office.mullinsheating@gmail.com",
+  "town": "Shrewsbury",
+  "t": "heat",
+  "s": [
+   "boilers",
+   "servicing",
+   "repairs",
+   "central",
+   "careplans"
+  ],
+  "flaw": "Your current site still shows a \"Copyright 2025\" footer and typos like \"No automated replys\", and Google is listing casino \"free spins\" pages under your web address, which usually means the site has been hacked"
+ },
+ {
+  "slug": "gas-safe-central-heating",
+  "name": "Gas Safe Central Heating",
+  "legal": "Gas Safe Central Heating Limited",
+  "co": "06929869",
+  "phone": "0800 834 773",
+  "email": "info@gassafecentralheating.com",
+  "town": "Knowle, Solihull",
+  "t": "heat",
+  "s": [
+   "boilers",
+   "servicing",
+   "repairs",
+   "central",
+   "plumbing",
+   "careplans"
+  ],
+  "flaw": "On your current site, the contact page just redirects back to itself, and the list of areas you cover has typos like \"Royal Lemington Spa\" and \"Litchfield\""
+ },
+ {
+  "slug": "lt-paving",
+  "name": "LT Paving",
+  "legal": "L T Paving Ltd",
+  "co": "13372373",
+  "phone": "01564 718512",
+  "email": "ltpaving@outlook.com",
+  "town": "Wythall",
+  "t": "outdoor",
+  "s": [
+   "driveways",
+   "patios",
+   "landscaping",
+   "drivewayclean"
+  ],
+  "flaw": "Your current site has typos on the homepage like \"offer our best advise\" and \"if your looking\", and the footer copyright line has no year at all"
+ },
+ {
+  "slug": "careys-plumbing",
+  "name": "Careys Plumbing",
+  "legal": "Careys Plumbing Services Ltd",
+  "co": "16300814",
+  "phone": "0121 288 9944",
+  "email": "careysplumbingltd@gmail.com",
+  "town": "Water Orton",
+  "t": "heat",
+  "s": [
+   "boilers",
+   "servicing",
+   "repairs",
+   "central",
+   "plumbing"
+  ],
+  "flaw": "Your current site shows the phone number \"01212 000000\" in the header and footer, which looks like a placeholder, and your Water Orton page just says \"Page Not Found\""
+ },
+ {
+  "slug": "tdh-roofing",
+  "name": "TDH Roofing",
+  "legal": "TDH Roofing Services Ltd",
+  "co": "",
+  "phone": "07588 735875",
+  "email": "tdhroofingservices@live.co.uk",
+  "town": "Upton-upon-Severn",
+  "t": "roof",
+  "s": [
+   "roofrepairs",
+   "newroofs",
+   "flatroofs",
+   "roofline"
+  ],
+  "flaw": "On your current site, the \"Our Services\" link and the photos on your Our Work page go nowhere, and Worcestershire is spelt \"Worcesershire\" in the footer"
+ },
+ {
+  "slug": "evesham-window-solutions",
+  "name": "Evesham Window Solutions",
+  "legal": "Evesham Window Solutions Ltd",
+  "co": "13449871",
+  "phone": "01386 335705",
+  "email": "info@eveshamwindowsolutionsltd.co.uk",
+  "town": "Evesham",
+  "t": "interiors",
+  "s": [
+   "windows",
+   "doors",
+   "conservatories",
+   "aluminium"
+  ],
+  "flaw": "On your current site, the \"Contact our team for a free quote\" link goes to a broken placeholder page, and the \"Latest News\" and \"Follow us\" links both just open your privacy policy"
+ },
+ {
+  "slug": "pears-home-improvements",
+  "name": "Pears Home Improvements",
+  "legal": "Pears Home Improvements Ltd",
+  "co": "07486060",
+  "phone": "01905 724085",
+  "email": "sales@pearshomeimprovements.co.uk",
+  "town": "Worcester",
+  "t": "interiors",
+  "s": [
+   "windows",
+   "doors",
+   "conservatories",
+   "conservatoryroofs",
+   "roofline"
+  ],
+  "flaw": "On your current site, the \"Media\" and \"Worcester\" menu links go nowhere, and the homepage shows raw video file names as text instead of the videos"
  }
 ]
