@@ -1195,5 +1195,182 @@
    "roofline"
   ],
   "flaw": "On your current site, the \"Media\" and \"Worcester\" menu links go nowhere, and the homepage shows raw video file names as text instead of the videos"
+ },
+ {
+  "slug": "prime-electrical",
+  "name": "Prime Electrical Services",
+  "legal": "Prime Electrical Services Ltd",
+  "co": "09837890",
+  "phone": "07495 852944",
+  "email": "prime_electrical@hotmail.com",
+  "town": "Nuneaton",
+  "t": "electric",
+  "s": [
+   "ev",
+   "fuseboards",
+   "rewires",
+   "eicr",
+   "faults",
+   "lighting"
+  ],
+  "flaw": "On your current site, the contact page shows raw form code like [text* \"name\" placeholder \"Contact Name\"] instead of an enquiry form, so customers can't send you a message there"
+ },
+ {
+  "slug": "alpine-summit-roofing",
+  "name": "Alpine Summit Roofing",
+  "legal": "Alpine Summit Roofing & Solar Ltd",
+  "co": "16116057",
+  "phone": "024 7531 8555",
+  "email": "info@alpinesummitroofing.co.uk",
+  "town": "Nuneaton",
+  "t": "roof",
+  "s": [
+   "newroofs",
+   "roofrepairs",
+   "flatroofs",
+   "roofline"
+  ],
+  "flaw": "Your current site stops people zooming in on their phones, and the contact page shows a bare web address where the enquiry form should be"
+ },
+ {
+  "slug": "wired-on-time",
+  "name": "Wired On Time",
+  "legal": "Wired On Time Ltd",
+  "co": "12474756",
+  "phone": "07444 094039",
+  "email": "admin@wiredontime.co.uk",
+  "town": "Shrewsbury",
+  "t": "electric",
+  "s": [
+   "rewires",
+   "eicr",
+   "ev",
+   "faults",
+   "lighting"
+  ],
+  "flaw": "Your current site still shows a ©2025 footer, and the homepage has leftover template links reading \"Service 1 link\" and \"Service 2 link\". The contact page also says both \"Monday to Friday, 8 AM–6 PM\" and \"Open 24/7\""
+ },
+ {
+  "slug": "redss",
+  "name": "REDSS",
+  "legal": "REDSS (UK) Ltd",
+  "co": "13098104",
+  "phone": "0121 517 0868",
+  "email": "info@redss.uk",
+  "town": "Solihull",
+  "t": "electric",
+  "s": [
+   "commercial",
+   "eicr",
+   "rewires",
+   "ev",
+   "solar",
+   "lighting"
+  ],
+  "flaw": "On your current site, the Facebook, Twitter, Instagram and LinkedIn icons just go to those sites' home pages rather than your own profiles, and the footer spells the company name \"REDDS (UK) Ltd\""
+ },
+ {
+  "slug": "ray-of-light-electrical",
+  "name": "Ray of Light Electrical",
+  "legal": "Ray of Light Electrical Services Ltd",
+  "co": "07556964",
+  "phone": "07970 077579",
+  "email": "rayoflightes@gmail.com",
+  "town": "Coventry",
+  "t": "electric",
+  "s": [
+   "rewires",
+   "fuseboards",
+   "eicr",
+   "faults",
+   "lighting"
+  ],
+  "flaw": "Your current site's homepage heading says \"NICIEC Approved\" instead of NICEIC, and it says you have over 35 years' experience while the Domestic page says over 26 years"
+ },
+ {
+  "slug": "morgan-roofing",
+  "name": "Morgan Roofing",
+  "legal": "Morgan Roofing Coventry Limited",
+  "co": "06350149",
+  "phone": "024 7671 4341",
+  "email": "info@morgan-roofing.co.uk",
+  "town": "Coventry",
+  "t": "roof",
+  "s": [
+   "newroofs",
+   "roofrepairs",
+   "flatroofs",
+   "roofline"
+  ],
+  "flaw": "On your current site, raw web addresses for your enquiry form and reviews widget show up as plain text on the homepage and contact page, and a heading reads \"Specialists53 Years\" with the space missing"
+ },
+ {
+  "slug": "ks-installations",
+  "name": "KS Installations",
+  "legal": "K N Smith Limited",
+  "co": "07885239",
+  "phone": "07813 188806",
+  "email": "ksinstallations@hotmail.co.uk",
+  "town": "Bromsgrove",
+  "t": "heat",
+  "s": [
+   "boilers",
+   "servicing",
+   "bathroomsheat",
+   "plumbing"
+  ],
+  "flaw": "Your current site's homepage gives two different office numbers (0121 445 5636 and 01527 913 461), and the Terms of Use and Privacy links take people to Yell's own pages rather than yours"
+ },
+ {
+  "slug": "ad-and-c-electrical",
+  "name": "AD and C Electrical",
+  "legal": "AD and C Electrical Services Limited",
+  "co": "08479644",
+  "phone": "07944 020814",
+  "email": "info@adandcelectrical.co.uk",
+  "town": "Shirley, Solihull",
+  "t": "electric",
+  "s": [
+   "commercial",
+   "eicr",
+   "rewires",
+   "fuseboards",
+   "lighting"
+  ],
+  "flaw": "Your current site still has the default \"Welcome to the Forum!\" page with raw code showing on it, and there are typos such as \"Commmercial\", \"Installtion\" and \"Certifaction\""
+ },
+ {
+  "slug": "willox-electrical",
+  "name": "Willox Electrical",
+  "legal": "Willox Electrical Ltd",
+  "co": "",
+  "phone": "07702 969036",
+  "email": "hello@willox.co.uk",
+  "town": "Worcester",
+  "t": "electric",
+  "s": [
+   "ev",
+   "fuseboards",
+   "rewires",
+   "eicr",
+   "lighting"
+  ],
+  "flaw": "On your current site, the \"Electrical Installations\" menu link just reloads the homepage instead of opening a service page, and the \"Sitemap\" link opens a glossary page instead"
+ },
+ {
+  "slug": "black-country-glazing",
+  "name": "Black Country Glazing",
+  "legal": "Black Country Glazing Ltd",
+  "co": "03180082",
+  "phone": "01384 566100",
+  "email": "quotations@blackcountryglazing.com",
+  "town": "Cradley Heath",
+  "t": "interiors",
+  "s": [
+   "windows",
+   "doors",
+   "conservatories"
+  ],
+  "flaw": "On your current site, the About Us page has a heading reading \"WHAT OUR CUSTOMER SAY\", and the opening hours are written as \"Mon-Friday\""
  }
 ]
