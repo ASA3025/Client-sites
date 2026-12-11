@@ -1372,5 +1372,173 @@
    "conservatories"
   ],
   "flaw": "On your current site, the About Us page has a heading reading \"WHAT OUR CUSTOMER SAY\", and the opening hours are written as \"Mon-Friday\""
+ },
+ {
+  "slug": "2020-solar-pv",
+  "name": "2020 Solar PV",
+  "legal": "2020 Solar PV Ltd",
+  "co": "07456512",
+  "phone": "01386 802020",
+  "email": "enquiries@2020solarpv.com",
+  "town": "Strensham, Worcestershire",
+  "t": "electric",
+  "s": [
+   "solar",
+   "ev",
+   "evbusiness"
+  ],
+  "flaw": "Your current site's cookie banner shows unfilled template text like \"{title}\" and \"Manage {vendor_count} vendors\", and the footer copyright line has no year"
+ },
+ {
+  "slug": "mr24hourplumber",
+  "name": "Mr 24 Hour Plumber",
+  "legal": "Mr24HourPlumber Ltd",
+  "co": "14779586",
+  "phone": "0800 861 1539",
+  "email": "enquiries@mr24hourplumber.co.uk",
+  "town": "Worcester",
+  "t": "heat",
+  "s": [
+   "plumbing",
+   "plumbingsmall",
+   "drainage"
+  ],
+  "flaw": "Your Worcester plumber page asks \"Looking for a reliable emergency plumber in Chippenham?\", the footer still says Copyright 2025, and the \"24/7 Emergency Plumbing\" link goes nowhere"
+ },
+ {
+  "slug": "earlsdon-heating",
+  "name": "Earlsdon Heating",
+  "legal": "The Earlsdon Heating Company Ltd",
+  "co": "07842084",
+  "phone": "024 7667 5349",
+  "email": "enquiries@ehcl.co.uk",
+  "town": "Coventry",
+  "t": "heat",
+  "s": [
+   "boilers",
+   "servicing",
+   "repairs",
+   "central",
+   "bathroomsheat",
+   "plumbing"
+  ],
+  "flaw": "Your current site still shows a ©2018 footer and testimonials dated 2018, and the finance logo on your homepage links to Hitachi's corporate website instead of the lender"
+ },
+ {
+  "slug": "touchwood-kitchens",
+  "name": "Touchwood Kitchens & Interiors",
+  "legal": "Touchwood Kitchens and Interiors Ltd",
+  "co": "",
+  "phone": "01543 732988",
+  "email": "info@touchwoodkitchensandinteriors.co.uk",
+  "town": "Great Wyrley",
+  "t": "interiors",
+  "s": [
+   "kitchens",
+   "design",
+   "bathrooms",
+   "bedrooms"
+  ],
+  "flaw": "On your current site, the reviews section says \"No data was found. We currently don't have any reviews on our website.\", and the Facebook, Instagram and YouTube links have a stray space coded into them, so they may not open your pages"
+ },
+ {
+  "slug": "genren-uk",
+  "name": "Genren",
+  "legal": "Genren UK Limited",
+  "co": "15701873",
+  "phone": "01743 664554",
+  "email": "info@genren.co.uk",
+  "town": "Shrewsbury",
+  "t": "electric",
+  "s": [
+   "solar",
+   "ev",
+   "commercial"
+  ],
+  "flaw": "On your current site, the EV charging section repeats the solar text (\"our solar PV systems are designed for long-term use\"), and several menu and footer links just point to \"#\" and go nowhere"
+ },
+ {
+  "slug": "solihull-heating-bathrooms",
+  "name": "Solihull Heating & Bathrooms",
+  "legal": "Solihull Heating and Bathrooms Ltd",
+  "co": "09073192",
+  "phone": "07972 803544",
+  "email": "james@shb-ltd.co.uk",
+  "town": "Solihull",
+  "t": "heat",
+  "s": [
+   "boilers",
+   "central",
+   "servicing",
+   "bathroomsheat",
+   "kitchens"
+  ],
+  "flaw": "On your current site, the Instagram and Twitter icons go to those sites' home pages rather than your own profiles, and the homepage mentions \"NIC electricians\" rather than NICEIC"
+ },
+ {
+  "slug": "tjg-electrical",
+  "name": "TJG Electrical",
+  "legal": "TJG Electrical Ltd",
+  "co": "13243160",
+  "phone": "07881 505900",
+  "email": "tom@tjgelectrical.co.uk",
+  "town": "Cheadle, Staffordshire",
+  "t": "electric",
+  "s": [
+   "ev",
+   "commercial",
+   "solar"
+  ],
+  "flaw": "On your current site, the links above the Domestic, Commercial and Industrial sections just point to \"#\" and go nowhere, and the Instagram captions on the homepage have typos like \"This weeks bathroom completed\""
+ },
+ {
+  "slug": "roofgard",
+  "name": "Roofgard",
+  "legal": "Roofgard Ltd",
+  "co": "",
+  "phone": "01926 346364",
+  "email": "roofgard@mail.com",
+  "town": "Southam",
+  "t": "roof",
+  "s": [
+   "roofrepairs",
+   "flatroofs",
+   "cladding",
+   "roofline"
+  ],
+  "nosite": true
+ },
+ {
+  "slug": "branston-kitchens",
+  "name": "Branston Kitchens & Bathrooms",
+  "legal": "Branston Kitchens & Bathrooms Ltd",
+  "co": "16896596",
+  "phone": "01283 890221",
+  "email": "info@branstonkitchensandbathrooms.co.uk",
+  "town": "Branston, Burton upon Trent",
+  "t": "interiors",
+  "s": [
+   "kitchens",
+   "bathrooms",
+   "design"
+  ],
+  "flaw": "On your current site, the homepage says \"the inframe affect\" instead of effect, and \"Lets get started on your dream kitchen today\" is missing its apostrophe"
+ },
+ {
+  "slug": "life-quality-bathing",
+  "name": "Life Quality Bathing",
+  "legal": "Life Quality Bathing Limited",
+  "co": "13695894",
+  "phone": "0800 448 0448",
+  "email": "info@life-quality.co.uk",
+  "town": "Tamworth",
+  "t": "interiors",
+  "s": [
+   "accessible",
+   "walkinbaths",
+   "walkinshowers",
+   "bathrooms"
+  ],
+  "flaw": "Your current site's cookie banner shows unfilled template text like \"{title}\", the \"Cannot find us?\" map link on your showroom page goes nowhere, and that page has a \"for for\" typo"
  }
 ]

@@ -99,6 +99,10 @@ ART = {
 }
 
 OVR = {
+ "2020-solar-pv": ("Solar panels and batteries in Worcestershire, fitted properly.", "Solar PV, battery storage and EV charging for homes and businesses."),
+ "mr24hourplumber": ("Plumbers in Worcester, day or night.", "Emergency plumbing, leaks, repairs and drainage across Worcester."),
+ "genren-uk": ("Solar, batteries and EV charging in Shropshire.", "Clean energy for homes and businesses, designed and installed properly."),
+ "life-quality-bathing": ("Safe, easy bathing in Tamworth and the Midlands.", "Walk-in baths, walk-in showers and accessible bathrooms, with a showroom near Tamworth."),
  "easy2bathe": ("Bathing made easy and safe again.", "Walk-in baths, walk-in showers and accessible bathrooms, fitted across Dudley and the West Midlands."),
  "smart-energy-west-midlands": ("Warmer homes in Brierley Hill, with lower bills.", "Insulation, energy surveys and retrofit work for homes across the West Midlands."),
  "asterisk-maintenance": ("Property maintenance in Birmingham, sorted.", "Repairs, plumbing, electrics and kitchens for homes and landlords across Birmingham."),
