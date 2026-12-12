@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handover: co-parenting without the rows</title>
+<meta name="claude:search" content="Waitlist landing page for Handover, a co-parenting app for separated parents in the UK. It shows a phone mock-up with a shared week calendar, a handover reminder and a split school cost, then how it works, prices compared with OurFamilyWizard, and a button to join the waitlist. Deep blue page with yellow and coral accents.">
+<meta name="description" content="Handover is one calm app for separated parents: the kids' calendar, handovers, shared costs and a message record. £5 a month covers both parents.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#16305c;--card:#1f3f73;--line:#2d528e;--ink:#fff;--soft:#c3d2ea;--sun:#ffd24a;--coral:#ff7a66;--a:#7fc3ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:12px}
+.logo{font-weight:800;font-size:22px;display:flex;gap:10px;align-items:center}
+.logo svg{color:var(--sun)}
+a.cta{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:12px;background:var(--sun);color:#16305c;font-weight:800;text-decoration:none}
+a.cta.sm{min-height:44px;padding:8px 16px;font-size:15px;background:transparent;color:var(--ink);border:2px solid var(--sun)}
+a.cta:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;padding:28px 0 60px}
+h1{font-weight:800;font-size:clamp(36px,5.6vw,52px);line-height:1.05;margin:0 0 16px}
+.lead{color:var(--soft);font-size:19px;margin:0 0 24px;max-width:34em}
+.small{color:var(--soft);font-size:14px;margin-top:10px}
+.phone{background:#fff;color:#1b2b3a;border-radius:30px;padding:18px;max-width:380px;margin:0 auto;box-shadow:0 30px 70px rgba(0,0,0,.4);border:8px solid #0d1e3b}
+.ph{display:flex;justify-content:space-between;font-size:13px;color:#5a6b7b;margin-bottom:10px}
+.ph b{color:#16305c;font-size:16px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-bottom:6px}
+.week div{border-radius:8px;padding:6px 0;text-align:center;font-size:12px;font-weight:600}
+.m{background:#ffe9a3}.d{background:#cfe6ff}
+.key{display:flex;gap:14px;font-size:12px;color:#5a6b7b;margin-bottom:12px}
+.key i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.item{border:1px solid #e3e9ef;border-radius:14px;padding:10px 12px;margin-top:8px;font-size:14px}
+.item b{display:block;color:#16305c}
+.item span{color:#5a6b7b}
+.tag{float:right;font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px}
+.t1{background:#ffe3df;color:#b23a2a}.t2{background:#dff3e6;color:#1d6b3c}
+.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:52px 0}
+h2{font-size:32px;font-weight:800;margin:0 0 22px;line-height:1.1}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.three b{display:block;font-size:20px;margin-bottom:4px}
+.three span{color:var(--soft)}
+.num{color:var(--sun);font-weight:800;font-size:15px;display:block;margin-bottom:6px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:52px 0}
+.stats b{display:block;font-size:46px;font-weight:800;color:var(--sun);line-height:1.1}
+.stats span{color:var(--soft)}
+.stats a,footer a{color:var(--soft)}
+.cmp{padding:0 0 52px}
+.bar{margin:14px 0}
+.bar .l{display:flex;justify-content:space-between;font-weight:600;gap:10px;flex-wrap:wrap}
+.bar .t{height:18px;border-radius:9px;background:var(--line);margin-top:6px}
+.bar .f{height:100%;border-radius:9px}
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding:52px 0 64px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card .p{font-size:54px;font-weight:800;line-height:1}
+.card ul{padding-left:20px;color:var(--soft)}
+footer{color:var(--soft);font-size:14px;padding:24px 0 40px;border-top:1px solid var(--line)}
+@media(max-width:760px){.hero,.price{grid-template-columns:minmax(0,1fr)}.three,.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5-4 5 4v8H3z"/><path d="M13 11l4-3 4 3v8h-8"/></svg>Handover</div><a class="cta sm" href="https://tally.so/r/WJAeON">Join the waitlist</a></nav>
+<section class="hero">
+  <div>
+    <h1>Two homes. One calm place to sort it all.</h1>
+    <p class="lead">Handover keeps the kids' calendar, handovers, shared costs and messages in one app that both parents use. No more lost WhatsApps, no more "you never told me", and a clear record if you ever need one.</p>
+    <a class="cta" href="https://tally.so/r/WJAeON">Join the waitlist free</a>
+    <p class="small">Free to join. No card details. Takes 1 minute.</p>
+  </div>
+  <div class="phone" role="img" aria-label="Example Handover screen: a week calendar split between two homes, a handover reminder and a shared school trip cost">
+    <div class="ph"><b>This week</b><span>Mia &amp; Leo</span></div>
+    <div class="week"><div class="m">M</div><div class="m">T</div><div class="m">W</div><div class="d">T</div><div class="d">F</div><div class="d">S</div><div class="d">S</div></div>
+    <div class="key"><span><i class="m"></i>Mum's</span><span><i class="d"></i>Dad's</span></div>
+    <div class="item"><span class="tag t1">Thu 5pm</span><b>Handover at school gate</b><span>Leo's PE kit and inhaler go with him</span></div>
+    <div class="item"><span class="tag t2">Paid</span><b>School trip £24, split 50/50</b><span>Dad paid £12 · receipt attached</span></div>
+    <div class="item"><b>Swap request</b><span>Can we swap Sat for next Sun? · Accepted</span></div>
+  </div>
+</section>
+</div>
+<section class="band"><div class="wrap">
+  <h2>How it works</h2>
+  <div class="three">
+    <div><span class="num">Step 1</span><b>One parent signs up</b><span>Invite your ex by email or text. One price covers you both, so nobody can refuse because of the cost.</span></div>
+    <div><span class="num">Step 2</span><b>Plan the weeks</b><span>Who has the kids when, handover times, swaps, school events and holidays, all in one shared calendar.</span></div>
+    <div><span class="num">Step 3</span><b>Keep it fair and on record</b><span>Split costs with receipts, and keep messages that can't be edited or deleted. Export them if a solicitor or court asks.</span></div>
+  </div>
+</div></section>
+<div class="wrap">
+<section class="stats">
+  <div><b>2.4m</b><span>separated families in Great Britain, with 3.9 million children (<a href="https://www.gov.uk/government/statistics/separated-families-statistics-april-2014-to-march-2025/separated-families-statistics-april-2014-to-march-2025">DWP, 2025</a>)</span></div>
+  <div><b>£120</b><span>a year, per parent, is roughly what the best-known app costs, so both parents pay (<a href="https://www.mumsnet.com/talk/divorce_separation/5319967-coparenting-apps-for-the-uk">Mumsnet</a>)</span></div>
+  <div><b>£60</b><span>a year for Handover at launch, and that covers both of you</span></div>
+</section>
+<section class="cmp">
+  <h2>What a family pays in a year</h2>
+  <div class="bar"><div class="l"><span>OurFamilyWizard (both parents, basic plan)</span><span>about £165</span></div><div class="t"><div class="f" style="width:100%;background:var(--coral)"></div></div></div>
+  <div class="bar"><div class="l"><span>Handover (whole family)</span><span>£60</span></div><div class="t"><div class="f" style="width:36%;background:var(--sun)"></div></div></div>
+  <p class="small">OurFamilyWizard's price is from its own pricing page ($110 a year per parent on its basic plan, about £82, and each parent needs their own subscription).</p>
+</section>
+<section class="price">
+  <div>
+    <h2>Free to join. Founding price at launch.</h2>
+    <p class="lead">Joining the waitlist is free and we won't ask for card details. When Handover launches, the first 100 families can sign up at £5 a month, locked in for as long as they keep it. No obligation.</p>
+    <a class="cta" href="https://tally.so/r/WJAeON">Join the waitlist free</a>
+  </div>
+  <div class="card">
+    <div class="p">£5<span style="font-size:20px;color:var(--soft);font-weight:400"> / month for both parents</span></div>
+    <ul><li>Shared calendar for both homes</li><li>Handover reminders and swap requests</li><li>Shared costs with receipts</li><li>Messages that can't be edited or deleted</li><li>Export a record for a solicitor or court</li></ul>
+  </div>
+</section>
+<footer>Handover is in early testing and isn't live yet. Joining the waitlist costs nothing and we'll only email you about Handover.</footer>
+</div>
+</body>
+</html>
