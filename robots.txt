@@ -5,3 +5,5 @@ Allow: /assets/
 Allow: /websites/
 Allow: /ai/
 Disallow: /
+Allow: /sitemap.xml
+Sitemap: https://forgewell.uk/sitemap.xml
