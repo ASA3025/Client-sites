@@ -3,4 +3,5 @@ Allow: /$
 Allow: /index.html
 Allow: /assets/
 Allow: /websites/
+Allow: /ai/
 Disallow: /
